@@ -1,0 +1,872 @@
+{
+  "site": {
+    "name": "ChronoLux",
+    "tagline": "Time Is Your Most Valuable Asset",
+    "subtext": "Explore premium timepieces from the world's finest watchmakers. Each watch tells a story of precision, craftsmanship, and heritage.",
+    "email": "support@chronolux.com",
+    "phone": "+1 (800) 246-8679",
+    "address": "Fifth Avenue, New York, NY 10001",
+    "hours": "Mon–Sat: 9AM – 6PM EST",
+    "social": {
+      "facebook": "https://facebook.com/chronolux",
+      "instagram": "https://instagram.com/chronolux",
+      "twitter": "https://twitter.com/chronolux",
+      "youtube": "https://youtube.com/chronolux"
+    }
+  },
+
+  "payment": {
+    "bkash": {
+      "label": "bKash",
+      "number": "01712-345678"
+    },
+    "rocket": {
+      "label": "Rocket",
+      "number": "01819-876543"
+    },
+    "nagad": {
+      "label": "Nagad",
+      "number": "01600-112233"
+    },
+    "free_shipping_above": 200,
+    "shipping_fee": 15
+  },
+
+  "brands": [
+    {
+      "name": "Rolex",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/9/95/Rolex_logo.svg/800px-Rolex_logo.svg.png"
+    },
+    {
+      "name": "Omega",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Omega_logo.svg/800px-Omega_logo.svg.png"
+    },
+    {
+      "name": "Tag Heuer",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/TAG_Heuer_logo.svg/800px-TAG_Heuer_logo.svg.png"
+    },
+    {
+      "name": "Seiko",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Seiko_logo.svg/800px-Seiko_logo.svg.png"
+    },
+    {
+      "name": "Casio",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Casio_logo.svg/800px-Casio_logo.svg.png"
+    },
+    {
+      "name": "Tissot",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Tissot_Logo.svg/800px-Tissot_Logo.svg.png"
+    },
+    {
+      "name": "Longines",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Longines_logo.svg/800px-Longines_logo.svg.png"
+    },
+    {
+      "name": "Fossil",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Fossil_Group_logo.svg/800px-Fossil_Group_logo.svg.png"
+    },
+    {
+      "name": "Breitling",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Breitling_logo.svg/800px-Breitling_logo.svg.png"
+    },
+    {
+      "name": "IWC",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/IWC_logo.svg/800px-IWC_logo.svg.png"
+    }
+  ],
+
+  "categories": [
+    {
+      "name": "Luxury",
+      "icon": "👑",
+      "desc": "Timeless prestige & heritage craftsmanship",
+      "color": "from-yellow-900/40 to-black"
+    },
+    {
+      "name": "Sport",
+      "icon": "🏆",
+      "desc": "Built for performance & adventure",
+      "color": "from-blue-900/40 to-black"
+    },
+    {
+      "name": "Smartwatch",
+      "icon": "📱",
+      "desc": "Connected lifestyle & health tracking",
+      "color": "from-green-900/40 to-black"
+    },
+    {
+      "name": "Casual",
+      "icon": "⌚",
+      "desc": "Everyday elegance for any occasion",
+      "color": "from-purple-900/40 to-black"
+    },
+    {
+      "name": "Diver",
+      "icon": "🤿",
+      "desc": "Deep sea certified, built to explore",
+      "color": "from-cyan-900/40 to-black"
+    },
+    {
+      "name": "Dress",
+      "icon": "🎩",
+      "desc": "Formal sophistication at its finest",
+      "color": "from-rose-900/40 to-black"
+    }
+  ],
+
+  "hero_slides": [
+    {
+      "headline": "Time Is Your Most Valuable Asset",
+      "subtext": "Explore premium timepieces from the world's finest watchmakers.",
+      "image": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=1600&q=80",
+      "cta": "Shop Now"
+    },
+    {
+      "headline": "Crafted for the Extraordinary",
+      "subtext": "Every second counts. Choose a watch that reflects who you are.",
+      "image": "https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?w=1600&q=80",
+      "cta": "View Collections"
+    },
+    {
+      "headline": "Swiss Precision. Timeless Style.",
+      "subtext": "Discover our curated selection of authentic Swiss timepieces.",
+      "image": "https://images.unsplash.com/photo-1547996160-81dfa63595aa?w=1600&q=80",
+      "cta": "Explore Now"
+    }
+  ],
+
+  "products": [
+    {
+      "id": 1,
+      "brand": "Rolex",
+      "model": "Submariner Date",
+      "desc": "The quintessential diver's watch. Oystersteel case, unidirectional rotatable bezel with Cerachrom insert, and waterproof to 300m. Powered by the Calibre 3235 with 70-hour power reserve.",
+      "shortDesc": "Swiss automatic, Cerachrom bezel, 300m water resistance",
+      "price": 10550,
+      "salePrice": null,
+      "rating": 4.9,
+      "reviews": 2847,
+      "category": "Diver",
+      "badge": "NEW",
+      "inStock": true,
+      "image": "https://images.unsplash.com/photo-1548169874-53e85f753f1e?w=600&q=80",
+      "specs": {
+        "movement": "Calibre 3235 Automatic",
+        "caseDiameter": "41mm",
+        "caseMaterial": "Oystersteel",
+        "waterResistance": "300m / 1000ft",
+        "crystal": "Scratch-resistant sapphire",
+        "bracelet": "Oyster bracelet"
+      },
+      "tags": ["luxury", "diver", "swiss", "automatic"]
+    },
+    {
+      "id": 2,
+      "brand": "Omega",
+      "model": "Seamaster Diver 300M",
+      "desc": "Born from the ocean, the Seamaster Diver 300M features a Co-Axial Master Chronometer movement, ceramic dial and bezel, and impressive 300m water resistance. An icon worn by James Bond.",
+      "shortDesc": "Co-Axial Master Chronometer, ceramic bezel, dive-ready",
+      "price": 6150,
+      "salePrice": 5500,
+      "rating": 4.8,
+      "reviews": 1923,
+      "category": "Diver",
+      "badge": "NEW",
+      "inStock": true,
+      "image": "https://images.unsplash.com/photo-1594534475808-b18fc33b045e?w=600&q=80",
+      "specs": {
+        "movement": "Co-Axial Master Chronometer Cal. 8800",
+        "caseDiameter": "42mm",
+        "caseMaterial": "Stainless Steel",
+        "waterResistance": "300m / 1000ft",
+        "crystal": "Sapphire crystal",
+        "bracelet": "Metal bracelet"
+      },
+      "tags": ["diver", "swiss", "automatic", "james bond"]
+    },
+    {
+      "id": 3,
+      "brand": "Tag Heuer",
+      "model": "Carrera Calibre 5",
+      "desc": "Inspired by the legendary Carrera Panamericana road race, this watch combines motorsport heritage with contemporary design. Features a Calibre 5 automatic movement and exhibition caseback.",
+      "shortDesc": "Calibre 5 automatic, exhibition caseback, racing heritage",
+      "price": 3450,
+      "salePrice": 2800,
+      "rating": 4.7,
+      "reviews": 1204,
+      "category": "Dress",
+      "badge": "NEW",
+      "inStock": true,
+      "image": "https://images.unsplash.com/photo-1612817288484-6f916006741a?w=600&q=80",
+      "specs": {
+        "movement": "Calibre 5 Automatic",
+        "caseDiameter": "39mm",
+        "caseMaterial": "Stainless Steel",
+        "waterResistance": "100m",
+        "crystal": "Sapphire crystal",
+        "bracelet": "Alligator leather strap"
+      },
+      "tags": ["dress", "racing", "swiss", "automatic"]
+    },
+    {
+      "id": 4,
+      "brand": "Seiko",
+      "model": "Prospex LX SNR025",
+      "desc": "The Seiko Prospex LX combines advanced dive performance with refined aesthetics. Solar-powered with LumiBrite coating for exceptional legibility in the deepest waters. ISO 200m certified.",
+      "shortDesc": "Solar-powered, LumiBrite hands, ISO 200m diver certified",
+      "price": 750,
+      "salePrice": 599,
+      "rating": 4.6,
+      "reviews": 876,
+      "category": "Diver",
+      "badge": "NEW",
+      "inStock": true,
+      "image": "https://images.unsplash.com/photo-1622434641406-a158123450f9?w=600&q=80",
+      "specs": {
+        "movement": "Solar V157",
+        "caseDiameter": "44mm",
+        "caseMaterial": "Titanium",
+        "waterResistance": "200m",
+        "crystal": "Sapphire crystal",
+        "bracelet": "Titanium bracelet"
+      },
+      "tags": ["diver", "solar", "japanese", "sport"]
+    },
+    {
+      "id": 5,
+      "brand": "Casio",
+      "model": "G-Shock GA-2100",
+      "desc": "The CasiOak revolutionizes G-SHOCK design with an ultra-thin, octagonal analog-digital case. Triple sensor v3, Tough Solar, world time in 48 cities, and carbon core guard structure.",
+      "shortDesc": "Carbon core guard, Tough Solar, triple sensor, world time",
+      "price": 220,
+      "salePrice": 179,
+      "rating": 4.5,
+      "reviews": 3421,
+      "category": "Sport",
+      "badge": "NEW",
+      "inStock": true,
+      "image": "https://images.unsplash.com/photo-1542496658-e33a6d0d2b25?w=600&q=80",
+      "specs": {
+        "movement": "Tough Solar",
+        "caseDiameter": "45mm",
+        "caseMaterial": "Carbon / Resin",
+        "waterResistance": "200m",
+        "crystal": "Mineral glass",
+        "bracelet": "Resin band"
+      },
+      "tags": ["sport", "digital", "solar", "tough"]
+    },
+    {
+      "id": 6,
+      "brand": "Tissot",
+      "model": "PRX Powermatic 80",
+      "desc": "The PRX pays homage to Tissot's 1978 classic with its integrated bracelet and slim case. The Powermatic 80 movement offers an impressive 80-hour power reserve, COSC-level precision.",
+      "shortDesc": "Powermatic 80, 80hr power reserve, integrated bracelet, sapphire crystal",
+      "price": 595,
+      "salePrice": 475,
+      "rating": 4.7,
+      "reviews": 1102,
+      "category": "Casual",
+      "badge": "NEW",
+      "inStock": true,
+      "image": "https://images.unsplash.com/photo-1548690312-e3b507d8c110?w=600&q=80",
+      "specs": {
+        "movement": "Powermatic 80 Automatic",
+        "caseDiameter": "40mm",
+        "caseMaterial": "Stainless Steel",
+        "waterResistance": "100m",
+        "crystal": "Sapphire crystal",
+        "bracelet": "Integrated steel bracelet"
+      },
+      "tags": ["casual", "swiss", "automatic", "integrated bracelet"]
+    },
+    {
+      "id": 7,
+      "brand": "Fossil",
+      "model": "Gen 6 Wellness Edition",
+      "desc": "Fossil's most advanced smartwatch yet. Runs Wear OS by Google, features SpO2 monitoring, heart rate tracking, GPS, NFC payments, and rapid charging that gives you 24hrs in just 30 minutes.",
+      "shortDesc": "Wear OS, SpO2, heart rate, NFC payments, rapid charging",
+      "price": 349,
+      "salePrice": 279,
+      "rating": 4.3,
+      "reviews": 654,
+      "category": "Smartwatch",
+      "badge": "NEW",
+      "inStock": true,
+      "image": "https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?w=600&q=80",
+      "specs": {
+        "movement": "Wear OS by Google",
+        "caseDiameter": "44mm",
+        "caseMaterial": "Stainless Steel",
+        "waterResistance": "30m",
+        "crystal": "Gorilla Glass 3",
+        "bracelet": "Silicone strap"
+      },
+      "tags": ["smartwatch", "wear os", "health", "nfc"]
+    },
+    {
+      "id": 8,
+      "brand": "Longines",
+      "model": "Master Collection Moon Phase",
+      "desc": "Exuding classical elegance, the Longines Master Collection features a self-winding L888.4 movement with moon phase display, 72-hour power reserve, and an alligator leather strap.",
+      "shortDesc": "L888.4 self-winding, moon phase, 72hr power reserve",
+      "price": 2350,
+      "salePrice": 1950,
+      "rating": 4.8,
+      "reviews": 432,
+      "category": "Luxury",
+      "badge": "NEW",
+      "inStock": true,
+      "image": "https://images.unsplash.com/photo-1587836374828-4dbafa94cf0e?w=600&q=80",
+      "specs": {
+        "movement": "L888.4 Automatic",
+        "caseDiameter": "42mm",
+        "caseMaterial": "Stainless Steel",
+        "waterResistance": "30m",
+        "crystal": "Sapphire crystal",
+        "bracelet": "Alligator leather strap"
+      },
+      "tags": ["luxury", "moon phase", "swiss", "dress"]
+    },
+    {
+      "id": 9,
+      "brand": "Rolex",
+      "model": "Datejust 41 Wimbledon",
+      "desc": "The Datejust is the archetype of the classic watch. The Wimbledon dial, Oystersteel Rolesor case, fluted white gold bezel, and jubilee bracelet make this an eternal icon of refinement.",
+      "shortDesc": "Wimbledon dial, Oystersteel, jubilee bracelet, fluted bezel",
+      "price": 12500,
+      "salePrice": null,
+      "rating": 4.9,
+      "reviews": 3102,
+      "category": "Luxury",
+      "badge": "BESTSELLER",
+      "inStock": true,
+      "image": "https://images.unsplash.com/photo-1526045612212-70caf35c14df?w=600&q=80",
+      "specs": {
+        "movement": "Calibre 3235 Automatic",
+        "caseDiameter": "41mm",
+        "caseMaterial": "Oystersteel / White Gold",
+        "waterResistance": "100m",
+        "crystal": "Scratch-resistant sapphire",
+        "bracelet": "Jubilee bracelet"
+      },
+      "tags": ["luxury", "iconic", "swiss", "automatic"]
+    },
+    {
+      "id": 10,
+      "brand": "Omega",
+      "model": "Speedmaster Moonwatch",
+      "desc": "The legendary Moonwatch, worn by NASA astronauts on every crewed space mission since 1965. Manual-winding Calibre 1861, hesalite crystal, and a caseback engraved with the lunar module.",
+      "shortDesc": "Manual-winding, hesalite crystal, NASA certified Moonwatch",
+      "price": 6800,
+      "salePrice": null,
+      "rating": 4.9,
+      "reviews": 2654,
+      "category": "Dress",
+      "badge": "BESTSELLER",
+      "inStock": true,
+      "image": "https://images.unsplash.com/photo-1585123334904-845d60e97b29?w=600&q=80",
+      "specs": {
+        "movement": "Calibre 1861 Manual-winding",
+        "caseDiameter": "42mm",
+        "caseMaterial": "Stainless Steel",
+        "waterResistance": "50m",
+        "crystal": "Hesalite",
+        "bracelet": "Stainless steel bracelet"
+      },
+      "tags": ["space", "moonwatch", "chronograph", "swiss"]
+    },
+    {
+      "id": 11,
+      "brand": "Tag Heuer",
+      "model": "Aquaracer Professional 300",
+      "desc": "Built for the water, perfected for the wrist. The Aquaracer Professional 300 features a uni-directional rotating aluminum bezel, Super-LumiNova coating, and 300m water resistance.",
+      "shortDesc": "300m WR, aluminum bezel, Super-LumiNova, steel bracelet",
+      "price": 2150,
+      "salePrice": 1799,
+      "rating": 4.7,
+      "reviews": 987,
+      "category": "Diver",
+      "badge": "BESTSELLER",
+      "inStock": true,
+      "image": "https://images.unsplash.com/photo-1509048191080-d2984bad6ae5?w=600&q=80",
+      "specs": {
+        "movement": "Calibre 5 Automatic",
+        "caseDiameter": "43mm",
+        "caseMaterial": "Stainless Steel",
+        "waterResistance": "300m",
+        "crystal": "Sapphire crystal",
+        "bracelet": "Steel bracelet"
+      },
+      "tags": ["diver", "sport", "swiss", "automatic"]
+    },
+    {
+      "id": 12,
+      "brand": "Seiko",
+      "model": "5 Sports SRPD51",
+      "desc": "The Seiko 5 Sports brings together reliability and style at an accessible price. 4R36 automatic movement, day-date display, 100m water resistance, and a bold cushion case design.",
+      "shortDesc": "4R36 automatic, day-date, 100m WR, bold cushion case",
+      "price": 320,
+      "salePrice": 249,
+      "rating": 4.5,
+      "reviews": 2341,
+      "category": "Sport",
+      "badge": "BESTSELLER",
+      "inStock": true,
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80",
+      "specs": {
+        "movement": "4R36 Automatic",
+        "caseDiameter": "43mm",
+        "caseMaterial": "Stainless Steel",
+        "waterResistance": "100m",
+        "crystal": "Hardlex mineral",
+        "bracelet": "Stainless steel bracelet"
+      },
+      "tags": ["sport", "japanese", "automatic", "value"]
+    },
+    {
+      "id": 13,
+      "brand": "Casio",
+      "model": "Edifice EQB-1100",
+      "desc": "The flagship Edifice with Bluetooth connectivity and smartphone link. Solar-powered, triple-time world time display, chronograph, and a sleek full-metal construction for the boardroom.",
+      "shortDesc": "Bluetooth, solar, world time, triple chronograph, full metal",
+      "price": 380,
+      "salePrice": 299,
+      "rating": 4.4,
+      "reviews": 763,
+      "category": "Sport",
+      "badge": "BESTSELLER",
+      "inStock": true,
+      "image": "https://images.unsplash.com/photo-1581534888284-6e2e008a337e?w=600&q=80",
+      "specs": {
+        "movement": "Solar Quartz",
+        "caseDiameter": "44mm",
+        "caseMaterial": "Carbon / Stainless Steel",
+        "waterResistance": "100m",
+        "crystal": "Sapphire crystal",
+        "bracelet": "Metal bracelet"
+      },
+      "tags": ["sport", "bluetooth", "solar", "chronograph"]
+    },
+    {
+      "id": 14,
+      "brand": "Tissot",
+      "model": "T-Race MotoGP 2024",
+      "desc": "Official timekeeper of MotoGP, the T-Race MotoGP 2024 limited edition features a bold bicolor dial, tachymeter bezel, and quartz chronograph movement with 1/10 second precision.",
+      "shortDesc": "MotoGP limited edition, tachymeter, 1/10s chronograph",
+      "price": 695,
+      "salePrice": 575,
+      "rating": 4.6,
+      "reviews": 543,
+      "category": "Sport",
+      "badge": "BESTSELLER",
+      "inStock": true,
+      "image": "https://images.unsplash.com/photo-1551816230-ef5deaed4a26?w=600&q=80",
+      "specs": {
+        "movement": "Quartz Chronograph",
+        "caseDiameter": "45mm",
+        "caseMaterial": "Aluminium / Steel",
+        "waterResistance": "100m",
+        "crystal": "Sapphire crystal",
+        "bracelet": "Silicone strap"
+      },
+      "tags": ["sport", "motogp", "chronograph", "limited"]
+    },
+    {
+      "id": 15,
+      "brand": "Samsung",
+      "model": "Galaxy Watch 6 Classic",
+      "desc": "The Galaxy Watch 6 Classic brings back the beloved rotating bezel with premium health features including BIA body composition sensor, advanced sleep tracking, ECG, and blood pressure monitoring.",
+      "shortDesc": "Rotating bezel, BIA, ECG, blood pressure, advanced sleep tracking",
+      "price": 399,
+      "salePrice": 329,
+      "rating": 4.4,
+      "reviews": 1876,
+      "category": "Smartwatch",
+      "badge": "BESTSELLER",
+      "inStock": true,
+      "image": "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=600&q=80",
+      "specs": {
+        "movement": "Wear OS + One UI Watch",
+        "caseDiameter": "47mm",
+        "caseMaterial": "Stainless Steel",
+        "waterResistance": "50m",
+        "crystal": "Sapphire crystal",
+        "bracelet": "Leather strap"
+      },
+      "tags": ["smartwatch", "samsung", "health", "ecg"]
+    },
+    {
+      "id": 16,
+      "brand": "Longines",
+      "model": "HydroConquest GMT",
+      "desc": "The HydroConquest GMT adds a fourth hand and bidirectional inner bezel ring for tracking a second time zone. 300m water resistance, ceramic bezel, and automatic L3.890.4 manufacture movement.",
+      "shortDesc": "GMT, 300m diver, ceramic bezel, L3.890.4 automatic",
+      "price": 1850,
+      "salePrice": 1499,
+      "rating": 4.7,
+      "reviews": 618,
+      "category": "Diver",
+      "badge": "BESTSELLER",
+      "inStock": true,
+      "image": "https://images.unsplash.com/photo-1592820628349-fc9a42bb7e55?w=600&q=80",
+      "specs": {
+        "movement": "L3.890.4 Automatic GMT",
+        "caseDiameter": "41mm",
+        "caseMaterial": "Stainless Steel",
+        "waterResistance": "300m",
+        "crystal": "Sapphire crystal",
+        "bracelet": "Steel bracelet"
+      },
+      "tags": ["diver", "gmt", "swiss", "automatic"]
+    },
+    {
+      "id": 17,
+      "brand": "Apple",
+      "model": "Watch Ultra 2",
+      "desc": "The most capable Apple Watch ever made. Precision dual-frequency GPS, up to 60-hour battery, 2000 nit always-on display, depth gauge, water temperature sensor, and rugged titanium case.",
+      "shortDesc": "Titanium, dual-frequency GPS, 60hr battery, 100m dive rated",
+      "price": 799,
+      "salePrice": null,
+      "rating": 4.8,
+      "reviews": 4231,
+      "category": "Smartwatch",
+      "badge": "",
+      "inStock": true,
+      "image": "https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?w=600&q=80",
+      "specs": {
+        "movement": "Apple S9 SiP",
+        "caseDiameter": "49mm",
+        "caseMaterial": "Titanium",
+        "waterResistance": "100m",
+        "crystal": "Sapphire front crystal",
+        "bracelet": "Alpine loop / Ocean band"
+      },
+      "tags": ["smartwatch", "apple", "premium", "gps"]
+    },
+    {
+      "id": 18,
+      "brand": "Garmin",
+      "model": "Fenix 7X Solar",
+      "desc": "The ultimate adventure watch. Multi-band GPS for position accuracy in challenging environments, solar charging for unlimited battery, topographic maps, advanced health suite, and titanium bezel.",
+      "shortDesc": "Solar multi-band GPS, topo maps, titanium, adventure health suite",
+      "price": 999,
+      "salePrice": 849,
+      "rating": 4.7,
+      "reviews": 2109,
+      "category": "Sport",
+      "badge": "",
+      "inStock": true,
+      "image": "https://images.unsplash.com/photo-1551816230-ef5deaed4a26?w=600&q=80",
+      "specs": {
+        "movement": "GPS Smartwatch",
+        "caseDiameter": "51mm",
+        "caseMaterial": "Fiber-reinforced polymer / Titanium",
+        "waterResistance": "100m",
+        "crystal": "Sapphire crystal",
+        "bracelet": "Silicone strap"
+      },
+      "tags": ["sport", "gps", "solar", "adventure"]
+    },
+    {
+      "id": 19,
+      "brand": "Breitling",
+      "model": "Navitimer B01 Chronograph 43",
+      "desc": "Aviation's most iconic watch. The Navitimer's signature circular slide rule allows pilots to perform flight calculations. COSC-certified Breitling Manufacture Caliber 01 with 70-hour power reserve.",
+      "shortDesc": "Pilot slide rule, COSC certified, Manufacture Cal. B01, 70hr reserve",
+      "price": 8900,
+      "salePrice": null,
+      "rating": 4.8,
+      "reviews": 743,
+      "category": "Luxury",
+      "badge": "",
+      "inStock": true,
+      "image": "https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?w=600&q=80",
+      "specs": {
+        "movement": "Calibre B01 Automatic Chronograph",
+        "caseDiameter": "43mm",
+        "caseMaterial": "Stainless Steel",
+        "waterResistance": "30m",
+        "crystal": "Sapphire crystal",
+        "bracelet": "Navitimer bracelet"
+      },
+      "tags": ["luxury", "aviation", "chronograph", "swiss"]
+    },
+    {
+      "id": 20,
+      "brand": "IWC",
+      "model": "Pilot's Watch Mark XX",
+      "desc": "The pilot's watch for everyday adventures. Anti-magnetic soft iron inner case, Sellita SW300-1 automatic movement, scratch-resistant sapphire glass, and a clean, legible pilot dial.",
+      "shortDesc": "Anti-magnetic, SW300-1 automatic, 60hr reserve, pilot dial",
+      "price": 5600,
+      "salePrice": 4900,
+      "rating": 4.8,
+      "reviews": 521,
+      "category": "Dress",
+      "badge": "",
+      "inStock": true,
+      "image": "https://images.unsplash.com/photo-1547996160-81dfa63595aa?w=600&q=80",
+      "specs": {
+        "movement": "SW300-1 Automatic",
+        "caseDiameter": "40mm",
+        "caseMaterial": "Stainless Steel",
+        "waterResistance": "60m",
+        "crystal": "Sapphire crystal",
+        "bracelet": "Calf leather strap"
+      },
+      "tags": ["dress", "pilot", "swiss", "automatic"]
+    },
+    {
+      "id": 21,
+      "brand": "Rolex",
+      "model": "GMT-Master II Pepsi",
+      "desc": "The traveler's watch par excellence. The iconic red and blue 'Pepsi' Cerachrom bezel allows tracking of two time zones simultaneously. Oystersteel case with Jubilee bracelet.",
+      "shortDesc": "Pepsi bezel, GMT function, Jubilee bracelet, 100m WR",
+      "price": 13500,
+      "salePrice": null,
+      "rating": 4.9,
+      "reviews": 1876,
+      "category": "Luxury",
+      "badge": "",
+      "inStock": false,
+      "image": "https://images.unsplash.com/photo-1556685963-0b8b2b5b8f4a?w=600&q=80",
+      "specs": {
+        "movement": "Calibre 3285 Automatic",
+        "caseDiameter": "40mm",
+        "caseMaterial": "Oystersteel",
+        "waterResistance": "100m",
+        "crystal": "Scratch-resistant sapphire",
+        "bracelet": "Jubilee bracelet"
+      },
+      "tags": ["luxury", "gmt", "traveler", "iconic"]
+    },
+    {
+      "id": 22,
+      "brand": "Omega",
+      "model": "De Ville Tresor",
+      "desc": "A masterpiece of understated elegance. The De Ville Trésor houses the Master Chronometer Calibre 8511 in a slim 40mm case with a hand-stitched alligator leather strap and guilloché dial.",
+      "shortDesc": "Master Chronometer, guilloché dial, slim dress watch, alligator strap",
+      "price": 7200,
+      "salePrice": 6400,
+      "rating": 4.8,
+      "reviews": 312,
+      "category": "Dress",
+      "badge": "",
+      "inStock": true,
+      "image": "https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=600&q=80",
+      "specs": {
+        "movement": "Master Chronometer Cal. 8511",
+        "caseDiameter": "40mm",
+        "caseMaterial": "Sedna Gold",
+        "waterResistance": "30m",
+        "crystal": "Sapphire crystal",
+        "bracelet": "Alligator leather strap"
+      },
+      "tags": ["dress", "luxury", "swiss", "gold"]
+    },
+    {
+      "id": 23,
+      "brand": "Seiko",
+      "model": "Presage Sharp Edged",
+      "desc": "Inspired by traditional Japanese crafts, the Presage Sharp Edged features a unique 'kiriko' cut glass texture on the dial. Powered by the 6R35 automatic movement with 70-hour power reserve.",
+      "shortDesc": "Kiriko dial, 6R35 automatic, 70hr reserve, Japanese artistry",
+      "price": 550,
+      "salePrice": 450,
+      "rating": 4.7,
+      "reviews": 689,
+      "category": "Dress",
+      "badge": "",
+      "inStock": true,
+      "image": "https://images.unsplash.com/photo-1608831540955-35094d48694a?w=600&q=80",
+      "specs": {
+        "movement": "6R35 Automatic",
+        "caseDiameter": "40.2mm",
+        "caseMaterial": "Stainless Steel",
+        "waterResistance": "50m",
+        "crystal": "Sapphire crystal",
+        "bracelet": "Leather strap"
+      },
+      "tags": ["dress", "japanese", "automatic", "artisan"]
+    },
+    {
+      "id": 24,
+      "brand": "Tissot",
+      "model": "Le Locle Automatic",
+      "desc": "Tissot's entry into classic Swiss horology. The Le Locle features a beautifully decorated Powermatic 80 movement visible through the open caseback, guilloche dial, and a Roman numeral display.",
+      "shortDesc": "Powermatic 80, open caseback, guilloché dial, Roman numerals",
+      "price": 495,
+      "salePrice": 399,
+      "rating": 4.6,
+      "reviews": 891,
+      "category": "Casual",
+      "badge": "",
+      "inStock": true,
+      "image": "https://images.unsplash.com/photo-1619134778706-7015533a6150?w=600&q=80",
+      "specs": {
+        "movement": "Powermatic 80 Automatic",
+        "caseDiameter": "39.3mm",
+        "caseMaterial": "Stainless Steel",
+        "waterResistance": "30m",
+        "crystal": "Sapphire crystal",
+        "bracelet": "Leather strap"
+      },
+      "tags": ["casual", "swiss", "automatic", "classic"]
+    }
+  ],
+
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "James Wilson",
+      "location": "New York, USA",
+      "rating": 5,
+      "text": "The Omega Seamaster I ordered arrived in a stunning presentation box with certificate. Absolutely flawless timepiece — the ceramic bezel and sunburst dial are even more impressive in person. ChronoLux exceeded every expectation.",
+      "watch": "Omega Seamaster Diver 300M",
+      "avatar": "JW",
+      "date": "January 2025"
+    },
+    {
+      "id": 2,
+      "name": "Sophie Laurent",
+      "location": "Paris, France",
+      "rating": 5,
+      "text": "Genuine product, lightning-fast delivery to France, and the most beautiful packaging I've ever seen. My Longines Master Collection with the moon phase is exactly what I dreamed of. Will definitely shop here again.",
+      "watch": "Longines Master Collection",
+      "avatar": "SL",
+      "date": "December 2024"
+    },
+    {
+      "id": 3,
+      "name": "Arjun Mehta",
+      "location": "Mumbai, India",
+      "rating": 5,
+      "text": "I was skeptical about buying a luxury watch online but ChronoLux completely changed my mind. The Seiko Prospex arrived with all documentation, original box, and a personal thank-you note. Exceptional service.",
+      "watch": "Seiko Prospex LX",
+      "avatar": "AM",
+      "date": "February 2025"
+    },
+    {
+      "id": 4,
+      "name": "Emily Chen",
+      "location": "Singapore",
+      "rating": 5,
+      "text": "Customer service was absolutely top-notch. I had questions about the TAG Heuer Aquaracer and the team responded within the hour with detailed answers. The watch arrived 2 days early. Highly recommend!",
+      "watch": "Tag Heuer Aquaracer",
+      "avatar": "EC",
+      "date": "November 2024"
+    },
+    {
+      "id": 5,
+      "name": "Marco Bianchi",
+      "location": "Milan, Italy",
+      "rating": 5,
+      "text": "As a watch collector for 20+ years, I can say ChronoLux is among the best online dealers I've ever used. The Breitling Navitimer was perfectly authenticated and the price was the most competitive I found.",
+      "watch": "Breitling Navitimer B01",
+      "avatar": "MB",
+      "date": "March 2025"
+    },
+    {
+      "id": 6,
+      "name": "Aiko Tanaka",
+      "location": "Tokyo, Japan",
+      "rating": 4,
+      "text": "Ordered the Seiko Presage Sharp Edged for my husband's birthday. The kiriko dial is breathtaking in person — the photos don't do it justice. Delivery was prompt and packaging was impeccable.",
+      "watch": "Seiko Presage Sharp Edged",
+      "avatar": "AT",
+      "date": "January 2025"
+    }
+  ],
+
+  "why_choose_us": [
+    {
+      "icon": "✅",
+      "title": "100% Authentic Guaranteed",
+      "desc": "Every timepiece is rigorously verified by our in-house experts and comes with a certificate of authenticity and original manufacturer documentation."
+    },
+    {
+      "icon": " ",
+      "title": "Free Worldwide Shipping",
+      "desc": "Complimentary insured express shipping on all orders over $200, delivered to 150+ countries in discreet, secure packaging."
+    },
+    {
+      "icon": "🔧",
+      "title": "2-Year International Warranty",
+      "desc": "Full manufacturer warranty coverage honored worldwide, with ChronoLux concierge support for any service needs throughout your ownership."
+    },
+    {
+      "icon": " ",
+      "title": "30-Day Hassle-Free Returns",
+      "desc": "Not completely satisfied? Return your watch within 30 days in original condition for a full refund or exchange — no questions asked."
+    },
+    {
+      "icon": "🔒",
+      "title": "Secure & Encrypted Checkout",
+      "desc": "Your personal and payment information is protected with bank-level 256-bit SSL encryption across every step of the checkout process."
+    },
+    {
+      "icon": "🎁",
+      "title": "Luxury Gift Packaging",
+      "desc": "Every order ships in a premium ChronoLux gift box with ribbon, card, and a personalized message option — perfect for gifting."
+    }
+  ],
+
+  "how_it_works": [
+    {
+      "step": "01",
+      "icon": "🔍",
+      "title": "Browse Our Collection",
+      "desc": "Explore thousands of premium timepieces across all categories, brands, and price ranges with our advanced filtering system."
+    },
+    {
+      "step": "02",
+      "icon": "🔒",
+      "title": "Secure Checkout",
+      "desc": "Place your order with our encrypted, multi-payment secure checkout supporting bKash, Rocket, Nagad, and Cash on Delivery."
+    },
+    {
+      "step": "03",
+      "icon": "  ",
+      "title": "Expert Verification",
+      "desc": "Our horologists inspect and authenticate every watch before it leaves our facility, ensuring perfection."
+    },
+    {
+      "step": "04",
+      "icon": "🚀",
+      "title": "Fast Delivery",
+      "desc": "Your watch is carefully packed in luxury packaging and delivered express to your door within 3–7 business days."
+    }
+  ],
+
+  "footer_links": {
+    "quick_links": [
+      { "label": "Home", "to": "/" },
+      { "label": "Collections", "to": "/products" },
+      { "label": "New Arrivals", "to": "/products" },
+      { "label": "Best Sellers", "to": "/products" },
+      { "label": "All Brands", "to": "/products" }
+    ],
+    "customer_service": [
+      { "label": "FAQ", "to": "/" },
+      { "label": "Shipping Policy", "to": "/" },
+      { "label": "Return Policy", "to": "/" },
+      { "label": "Warranty Info", "to": "/" },
+      { "label": "Track My Order", "to": "/orders" },
+      { "label": "Contact Us", "to": "/" }
+    ]
+  },
+
+  "sale_banner": {
+    "label": "Limited Time",
+    "headline": "MEGA SALE",
+    "subtext": "Up to 40% OFF on Selected Models",
+    "cta": "Grab the Deal"
+  },
+
+  "newsletter": {
+    "headline": "Join the ChronoLux Inner Circle",
+    "subtext": "Get exclusive deals, new arrivals & expert watch care tips delivered to your inbox. No spam, ever.",
+    "placeholder": "Enter your email address",
+    "cta": "Subscribe Now",
+    "successMsg": "✅ Welcome to the Inner Circle! Check your inbox."
+  }
+}

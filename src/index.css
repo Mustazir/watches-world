@@ -1,0 +1,157 @@
+@import "tailwindcss";
+
+
+* { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #0a0a0a;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.animate-marquee {
+  animation: marquee 20s linear infinite;
+}
+
+* { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #0a0a0a;
+  color: white;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+@keyframes marquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 20s linear infinite;
+}
+
+@layer components {
+
+  /* ── Colors as CSS variables ── */
+  :root {
+    --gold: #D4AF37;
+    --gold-dark: #b8941e;
+    --luxury: #0a0a0a;
+  }
+
+  /* ── Gold button ── */
+  .btn-gold {
+    @apply py-3 px-8 font-bold uppercase tracking-wider text-sm rounded-xl
+           transition-all duration-300 hover:scale-105;
+    background-color: var(--gold);
+    color: #000;
+  }
+  .btn-gold:hover {
+    background-color: var(--gold-dark);
+  }
+
+  /* ── Outlined gold button ── */
+  .btn-gold-outline {
+    @apply py-3 px-8 font-bold uppercase tracking-wider text-sm rounded-xl
+           transition-all duration-300 hover:scale-105;
+    border: 2px solid var(--gold);
+    color: var(--gold);
+  }
+  .btn-gold-outline:hover {
+    background-color: var(--gold);
+    color: #000;
+  }
+
+  /* ── Card base ── */
+  .card {
+    @apply bg-white/5 border border-white/10 rounded-2xl
+           transition-all duration-300
+           hover:border-yellow-500/40 hover:scale-[1.02]
+           hover:shadow-xl;
+  }
+
+  /* ── Gold text ── */
+  .text-gold {
+    color: var(--gold);
+  }
+
+  /* ── Gold background ── */
+  .bg-gold {
+    background-color: var(--gold);
+  }
+  .bg-gold:hover {
+    background-color: var(--gold-dark);
+  }
+
+  /* ── Gold dark background ── */
+  .bg-gold-dark {
+    background-color: var(--gold-dark);
+  }
+
+  /* ── Luxury dark background ── */
+  .bg-luxury {
+    background-color: var(--luxury);
+  }
+
+  /* ── Border gold ── */
+  .border-gold {
+    border-color: var(--gold);
+  }
+
+  /* ── Section heading ── */
+  .section-label {
+    @apply text-sm uppercase tracking-widest mb-2;
+    color: var(--gold);
+  }
+
+  .section-title {
+    @apply font-serif text-4xl font-bold text-white;
+  }
+
+  /* ── Input field ── */
+  .input-dark {
+    @apply w-full bg-black/40 border border-white/10 text-white
+           placeholder-gray-600 px-4 py-3 rounded-xl text-sm
+           outline-none transition-colors duration-200;
+  }
+  .input-dark:focus {
+    border-color: var(--gold);
+  }
+
+  /* ── Badge ── */
+  .badge-new {
+    @apply text-xs font-bold px-2 py-1 rounded tracking-wider uppercase;
+    background-color: rgba(255,255,255,0.1);
+    color: var(--gold);
+    border: 1px solid rgba(212,175,55,0.4);
+  }
+
+  .badge-bestseller {
+    @apply text-xs font-bold px-2 py-1 rounded tracking-wider uppercase;
+    background-color: var(--gold);
+    color: #000;
+  }
+
+  /* ── Nav link ── */
+  .nav-link {
+    @apply text-gray-300 hover:text-yellow-400 transition-colors
+           text-sm tracking-wider uppercase;
+  }
+
+  /* ── Gold divider ── */
+  .divider-gold {
+    @apply border-t my-4;
+    border-color: rgba(212,175,55,0.2);
+  }
+}
